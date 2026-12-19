@@ -11,7 +11,7 @@ def test_add_employee():
 
     assert result == {
         "name": "Rahul",
-        "department": "DevOps"
+        "department": "AWS"
     }
 
 
